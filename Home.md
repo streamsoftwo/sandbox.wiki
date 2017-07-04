@@ -28,3 +28,4 @@
 21. Switch to parameter estimation
 22. Plot the color-magnitude diagrams. Estimate turn-off ages.
 23. Correlation function of stars as a statistic to study/differentiate structure -- trying out with mock Gaia?
+24. Compare Halo wide binaries to Disk wide binaries.
